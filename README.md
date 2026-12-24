@@ -30,4 +30,4 @@
 2. LSPosed 管理器中启用模块，作用域勾选com.android.systemui、miui.systemui.plugin
 3. 重启系统界面（或重启手机）
 4. 打开模块设置预设与高度
-5. 布局设置会实时刷新
+5. 布局设置会实时刷新

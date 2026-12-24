@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Miuix dark palette (top.yukonga.miuix.kmp darkColorScheme defaults). -->
+    <color name="page_bg">#FF1B1B1B</color>
+    <color name="card_bg">#FF242424</color>
+    <color name="dialog_bg">#FF2D2D2D</color>
+    <color name="field_bg">#FF3A3A3A</color>
+
+    <color name="text_primary">#E6FFFFFF</color>
+    <color name="text_summary">#80FFFFFF</color>
+    <color name="text_hint">#FF787E96</color>
+    <color name="divider">#FF393939</color>
+
+    <color name="primary">#FF277AF7</color>
+    <color name="error">#FFF12522</color>
+
+    <color name="button_bg">#FF434343</color>
+    <color name="button_text">#FFD9D9D9</color>
+    <color name="button_ripple">#26FFFFFF</color>
+    <color name="row_ripple">#1FFFFFFF</color>
+    <color name="icon_ripple">#26FFFFFF</color>
+
+    <color name="switch_track_off">#FF505050</color>
+    <color name="switch_track_on">#FF277AF7</color>
+    <color name="switch_thumb">#FFFFFFFF</color>
+
+    <color name="slider_track">#33FFFFFF</color>
+    <color name="slider_progress">#FF277AF7</color>
+    <color name="slider_thumb">#FFFFFFFF</color>
+    <color name="slider_thumb_stroke">#FF505050</color>
+</resources>

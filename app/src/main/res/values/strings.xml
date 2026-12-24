@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DIY Media</string>
+    <string name="module_description">仅包含媒体通知布局预设与超级岛布局预设的独立模块</string>
+    <string name="editor_label">编辑布局</string>
+    <string name="diag_label">注入诊断</string>
+</resources>

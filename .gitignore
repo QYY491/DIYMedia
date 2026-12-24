@@ -1,0 +1,27 @@
+# Gradle / Android build output
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# 鏋勫缓浜х墿锛堝彂甯冭蛋 GitHub Releases锛屼笉鎻愪氦鍒颁粨搴擄級
+*.apk
+*.aab
+converted/
+
+# IDE
+.idea/
+*.iml
+
+# 绛惧悕鏉愭枡锛岀粷涓嶅叆搴?
+*.jks
+*.keystore
+keystore.properties
+
+# 宸ュ叿缂撳瓨
+__pycache__/
+*.pyc
+# 鏈満鐜涓庡唴閮ㄧ瑪璁帮紙涓嶅叕寮€锛?
+build.env
+鍐茬獊鍒嗘瀽_*.md

@@ -29,8 +29,8 @@ android {
         applicationId = "q.diy.media"
         minSdk = 33
         targetSdk = 34
-        versionCode = 20
-        versionName = "1.7.0"
+        versionCode = 1
+        versionName = "1.0.0"
     }
 
     signingConfigs {

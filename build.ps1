@@ -29,5 +29,5 @@ if (-not $gradle) {
 & $gradle -p $PSScriptRoot assembleRelease --console=plain
 if ($LASTEXITCODE -ne 0) { throw 'gradle assembleRelease failed' }
 $apk = Join-Path $PSScriptRoot 'app\build\outputs\apk\release\app-release.apk'
-Copy-Item $apk (Join-Path $PSScriptRoot 'QDiyMedia_v1.7.0.apk') -Force
-Write-Host ("OK -> " + (Join-Path $PSScriptRoot 'QDiyMedia_v1.7.0.apk'))
+Copy-Item $apk (Join-Path $PSScriptRoot 'DIY Media.apk') -Force
+Write-Host ("OK -> " + (Join-Path $PSScriptRoot 'DIY Media.apk'))
